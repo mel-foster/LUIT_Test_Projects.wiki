@@ -4,8 +4,8 @@ Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a com
 # Table of Contents
 1. [Projects](#projects)
     - [Deploying a Static Website to Amazon S3 using Git Actions](#Deploying-a-Static-Website-to-Amazon-S3-using-Git-Actions)
-        - [Project Overview](#project-overview)
-        - [Project Documentation](#project-documentation)
+      - [Workflow Overview](#section-1)
+            
     - [Project 2](#project-2)
     - [Project 3](#project-3)
 2. [Contributing](#contributing)
@@ -15,7 +15,8 @@ Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a com
 
 Welcome to the documentation for deploying a static website to Amazon S3 using GitHub Actions. This wiki page provides step-by-step instructions and best practices for setting up and automating the deployment process of your static website.
 
-### Project Overview
+## Workflow Overview
+<a name="section-1"></a>
 
 This project demonstrates how to automate the deployment of a static website to Amazon S3, a highly scalable and reliable object storage service provided by Amazon Web Services (AWS). By leveraging GitHub Actions, we can streamline the deployment process and ensure that any changes pushed to the repository trigger an automated deployment pipeline.
 
@@ -70,7 +71,6 @@ If you encounter any issues during the setup or deployment process, refer to the
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [jakejarvis/s3-sync-action](https://github.com/jakejarvis/s3-sync-action): GitHub Action used in this project for syncing files with an S3 bucket.
 
-### Project Documentation
 
 # Project 2
 # Project 3
