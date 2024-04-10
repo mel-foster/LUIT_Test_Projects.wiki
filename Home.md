@@ -1,7 +1,7 @@
 Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a comprehensive guide to navigating and understanding the contents of our project repository.
 
 # Projects
-1. [Project 1:  Deploying a Static Website to Amazon S3 using Git Actions](#deploying-a-static-website-to-amazon-s3-using-git-actions)
+1. [Project 1: Deploying a Static Website to Amazon S3 using Git Actions](#project-1-deploying-a-static-website-to-amazon-s3-using-git-actions)
     - [Setup Instructions](#setup-instructions)
     - [Best Practices](#best-practices)
     - [Troubleshooting](#troubleshooting)
@@ -12,7 +12,7 @@ Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a com
 4. [Contributing](#contributing)
 
 
-## **Deploying a Static Website to Amazon S3 using Git Actions**
+## Project 1: Deploying a Static Website to Amazon S3 using Git Actions
 
 This project demonstrates how to automate the deployment of a static website to Amazon S3, a highly scalable and reliable object storage service provided by Amazon Web Services (AWS). By leveraging GitHub Actions, we can streamline the deployment process and ensure that any changes pushed to the repository trigger an automated deployment pipeline.
 
