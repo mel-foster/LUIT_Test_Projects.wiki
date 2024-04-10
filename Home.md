@@ -12,11 +12,11 @@ Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a com
 4. [Contributing](#contributing)
 
 
-## Deploying a Static Website to Amazon S3 using Git Actions
+## **Deploying a Static Website to Amazon S3 using Git Actions**
 
 This project demonstrates how to automate the deployment of a static website to Amazon S3, a highly scalable and reliable object storage service provided by Amazon Web Services (AWS). By leveraging GitHub Actions, we can streamline the deployment process and ensure that any changes pushed to the repository trigger an automated deployment pipeline.
 
-### Setup Instructions
+### **Set Up Instructions**
 
 To deploy your static website to Amazon S3 using GitHub Actions, follow these steps:
 
@@ -41,7 +41,7 @@ To deploy your static website to Amazon S3 using GitHub Actions, follow these st
     - Monitor the workflow execution in the "Actions" tab of your GitHub repository.
     - Verify the deployment by accessing your website via the S3 bucket's website URL.
 
-### Best Practices
+### **Best Practices**
 
 To ensure a smooth and efficient deployment process, consider the following best practices:
 - **Infrastructure as Code (IaC)**: Define your AWS infrastructure using Infrastructure as Code tools like AWS CloudFormation or AWS CDK.
@@ -52,19 +52,19 @@ To ensure a smooth and efficient deployment process, consider the following best
 - **Version Control**: Use version control for all code and configuration files, including infrastructure code, deployment scripts, and CI/CD pipeline configurations.
 - **Documentation**: Maintain thorough documentation for your deployment pipeline, including setup instructions, configuration details, and troubleshooting steps.
 
-### Troubleshooting
+### **Troubleshooting**
 
 If you encounter any issues during the setup or deployment process, refer to the troubleshooting section in the GitHub repository or seek assistance from the project contributors and community.
 
-### Resources
+### **Resources**
 
 - [AWS Management Console](https://aws.amazon.com/console/)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 - [jakejarvis/s3-sync-action](https://github.com/jakejarvis/s3-sync-action): GitHub Action used in this project for syncing files with an S3 bucket.
 
 
-# Project 2
-# Project 3
+## Project 2
+## Project 3
 
 ## Contributing
 These projects were assigned by Head Career Coach of Level Up in Tech, Troy Ingram completed by Mel Foster
