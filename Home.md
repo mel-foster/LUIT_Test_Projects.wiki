@@ -19,8 +19,6 @@ Welcome to the documentation for deploying a static website to Amazon S3 using G
 
 This project demonstrates how to automate the deployment of a static website to Amazon S3, a highly scalable and reliable object storage service provided by Amazon Web Services (AWS). By leveraging GitHub Actions, we can streamline the deployment process and ensure that any changes pushed to the repository trigger an automated deployment pipeline.
 
-## Table of Contents
-
 1. [Setup Instructions](#setup-instructions)
 2. [Best Practices](#best-practices)
 3. [Troubleshooting](#troubleshooting)
