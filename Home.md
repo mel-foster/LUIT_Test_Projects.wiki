@@ -1,7 +1,7 @@
 ## Introduction
 Welcome to the wiki for LUIT Test Projects repository! This wiki serves as a comprehensive guide to navigating and understanding the contents of our project repository.
 
-## Table of Contents
+# Table of Contents
 1. [Projects](#projects)
     - [Deploying a Static Website to Amazon S3 using Git Actions](#Deploying-a-Static-Website-to-Amazon-S3-using-Git-Actions)
         - [Project Overview](#project-overview)
