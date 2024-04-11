@@ -53,8 +53,10 @@ To ensure a smooth and efficient deployment process, consider the following best
 - **Documentation**: Maintain thorough documentation for your deployment pipeline, including setup instructions, configuration details, and troubleshooting steps.
 
 ### **Troubleshooting**
+_**Please note:**_ By default, pull requests originating from forks will not activate a Workflow. This is a precautionary measure implemented to mitigate potential security risks.
 
 If you encounter any issues during the setup or deployment process, refer to the troubleshooting section in the GitHub repository or seek assistance from the project contributors and community.
+
 
 ### **Resources**
 
